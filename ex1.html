@@ -46,7 +46,7 @@ const d = new Date();
 console.log(`d.toLocaleDateString("en-US") = ${d.toLocaleDateString("en-US")}`);
 console.log(`d.toLocaleDateString("en-CA") = ${d.toLocaleDateString("en-CA")}`);
 let month = d.getMonth();
-console.log(month+1);
+console.log(month);
 console.log(d.toLocaleDateString("en-US", {weekday: "long"}));
 if (month >= 3 && month <= 5) {
     console.log("Spring");
