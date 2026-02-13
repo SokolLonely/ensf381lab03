@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lab3 -- Exercise 1</title>
+</head>
+<body>
+<h1>JavaScript Lab Exercise 1</h1>
+<script>
+    //ex1a
+var n = 1;
+let a = 2;
+a = 5;
+console.log(a);
+const lastName = 3;
+try{
+    lastName = 4;
+}catch(e){
+    console.log("Error: cannot reassign const");
+}
+
+//ex1b
+let string1 = "Hello, World!"
+let string2 = "JavaScript is fun!"
+console.log(string1.length);
+console.log(string1.concat( string2));
+let string3 = string2.replace("fun", "awesome");
+console.log(string3);
+
+//ex1c
+let name = "Alice"
+let age = 25;
+console.log(`My name is ${name} and I am ${age} years old.`);
+
+//ex1d
+const students = ["Alice", "Tom", "Charlie"]
+const ages = [19, 21, 20]
+for (let i = 0; i < students.length; i++) {
+let studentInfo = `My name is ${students[i]} and I am ${ages[i]} years old`;
+console.log(studentInfo);
+}
+
+//ex1e
+const d = new Date("2026-02-13");
+console.log(`d.toLocaleDateString("en-US") = ${d.toLocaleDateString("en-US")}`);
+console.log(`d.toLocaleDateString("en-CA") = ${d.toLocaleDateString("en-CA")}`);
+let month = d.getMonth();
+console.log(month+1);
+console.log(d.toLocaleDateString("en-US", {weekday: "long"}));
+if (month >= 3 && month <= 5) {
+    console.log("Spring");
+} else if (month >= 6 && month <= 8) {
+    console.log("Summer");
+} else if (month >= 9 && month <= 11) {
+    console.log("Autumn");
+} else {
+    console.log("Winter");
+}
+</script>
+</body>
+</html>
