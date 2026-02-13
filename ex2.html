@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 2</title>
+</head>
+<body>
+    <script>
+        // let calculateSum = (x, y) => x+y;
+        // let calculateDiff = (x, y) => x-y;
+        let calculateSum = (x, y=5) => x+y;
+        let calculateDiff = (i, j=2) => i-j;
+        let calculateProduct = (j, k) => j*k;
+        let calculateQuotient = (a, b) => {
+            if (b == 0){
+                console.log('Error: Cannot Divide by Zero');
+            }
+            else {
+                return a/b;
+            }
+        };
+        let calculator = (num1, num2, operation) => {
+            return operation(num1, num2);
+        };
+    </script>
+    
+</body>
+</html>
